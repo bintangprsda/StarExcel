@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "Excel Staff Input Helper",
+  "version": "1.0",
+  "description": "Auto-input kode staff di Excel by @bintangprsda",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "options_page": "options.html",
+  "host_permissions": [
+    "https://*.sharepoint.com/*",
+    "https://*.office.live.com/*",
+    "https://*.officeapps.live.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.sharepoint.com/*",
+        "https://*.office.live.com/*",
+        "https://*.officeapps.live.com/*"
+      ],
+      "js": [
+        "data.js",
+        "content.js"
+      ],
+      "css": [
+        "style.css"
+      ],
+      "all_frames": true
+    }
+  ],
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "action": {
+    "default_title": "Excel Staff Helper",
+    "default_icon": "icon.png"
+  }
+}

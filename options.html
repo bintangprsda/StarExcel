@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Manajemen Staff - Premium Edition</title>
+    <style>
+        :root {
+            --primary: #0078d4;
+            --danger: #d13438;
+            --bg: #faf9f8;
+            --text: #323130;
+            --border: #edebe9;
+        }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            background: white;
+            padding: 32px;
+            border-radius: 16px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+            width: 100%;
+            max-width: 800px;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 30px;
+        }
+        h1 { font-size: 24px; margin: 0; color: var(--primary); }
+        .subtitle { font-size: 14px; color: #605e5c; }
+
+        .category-block {
+            border: 1.5px solid var(--border);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 24px;
+            background: #ffffff;
+            transition: 0.2s;
+        }
+        .category-block:hover { border-color: var(--primary); }
+        
+        .category-header {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+            align-items: center;
+        }
+        .category-name-input {
+            font-size: 16px;
+            font-weight: 700;
+            border: none;
+            border-bottom: 2px solid transparent;
+            padding: 4px 0;
+            outline: none;
+            color: var(--text);
+            flex-grow: 1;
+        }
+        .category-name-input:focus { border-bottom-color: var(--primary); }
+
+        .staff-grid {
+            display: grid;
+            grid-template-columns: 1fr 100px 40px;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        input {
+            padding: 8px 12px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-size: 13px;
+            outline: none;
+        }
+        input:focus { border-color: var(--primary); }
+
+        .btn {
+            cursor: pointer;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 13px;
+            transition: 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+        .btn-add { background: var(--primary); color: white; padding: 10px 20px; }
+        .btn-add:hover { background: #005a9e; }
+        
+        .btn-delete { background: #fff1f1; color: var(--danger); padding: 8px; }
+        .btn-delete:hover { background: var(--danger); color: white; }
+
+        .btn-cat-add { background: #f3f2f1; color: var(--text); padding: 10px 20px; width: 100%; margin-top: 20px; border: 2px dashed #ddd; }
+        .btn-cat-add:hover { background: #edebe9; border-color: var(--primary); }
+
+        .actions {
+            margin-top: 40px;
+            display: flex;
+            justify-content: flex-end;
+            gap: 12px;
+            position: sticky;
+            bottom: 0;
+            background: white;
+            padding: 20px 0;
+            border-top: 1px solid var(--border);
+        }
+        #status { font-size: 14px; color: #107c10; align-self: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1>Manajemen Database Staff</h1>
+                <div class="subtitle">Kelola kategori dan daftar staff untuk input Excel Online</div>
+            </div>
+        </div>
+
+        <div id="categories-container">
+            <!-- Categories will be rendered here -->
+        </div>
+
+        <button id="add-category" class="btn btn-cat-add">+ Tambah Kategori Baru</button>
+
+        <div class="actions">
+            <div id="status"></div>
+            <button id="save" class="btn btn-add">Simpan Semua Perubahan</button>
+        </div>
+    </div>
+    <script src="options.js"></script>
+</body>
+</html>
