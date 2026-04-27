@@ -191,7 +191,7 @@ function handleInteraction(e) {
     if (document.getElementById('staff-input-modal')?.contains(e.target)) return;
     const cell = e.target.closest('[role="gridcell"], .ewr-sheetgrid-cell, td[id*="Cell"], .grid-cell');
     const isSpreadsheetArea = e.target.closest('#grid-container, #MainView, .excel-viewport, canvas, .ewa-sheetgrid');
-    if (cell || isSpreadsheetArea) {
+    if (e.shiftKey && (cell || isSpreadsheetArea)) {
         targetCell = cell || e.target;
         setTimeout(() => createModal(e.pageX, e.pageY), 50);
     } else {

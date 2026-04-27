@@ -25,8 +25,8 @@ Karena extension ini belum dipublikasikan secara global, Anda bisa memasangnya m
 ## 📋 Cara Penggunaan
 
 1. Buka dokumen Excel di SharePoint atau Office Live.
-2. **Klik pada sel** mana saja yang ingin Anda isi.
-3. Popup **Excel Staff Helper** akan muncul secara otomatis di dekat kursor Anda.
+2. **Shift + Klik pada sel** mana saja yang ingin Anda isi.
+3. Popup **Excel Staff Helper** akan muncul di dekat kursor Anda.
 4. Pilih kategori staff (geser ke samping jika banyak).
 5. Klik **Nama Staff** yang diinginkan.
 6. Popup akan tertutup otomatis. Tekan **`Ctrl + V`** di keyboard untuk memasukkan kodenya ke sel Excel.
